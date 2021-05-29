@@ -70,7 +70,7 @@ List of options:
 - -con, -contributing - Adds the CONTRIBUTING.md file
 - -cop, --codeofproduct - Adds the file CODE_OF_PRODUCT.md
 
-Example of creating project from previous [item](###-first-template) with addition of Readme, Licence, Contributing and Code of product files.
+Example of creating project from previous [item](#the-very-first-template) with addition of Readme, Licence, Contributing and Code of product files.
 
 ![Demonstration of the -rm -li -con -cop flags](https://i.imgur.com/cUpjKiU.png)
 
@@ -85,7 +85,7 @@ List of options:
 - -ghw, -githubworkflows - Adds files for GitHub Workflows
 - -glci, -gitlabci - Adds files for GitLab CI
 
-Example project creation of one of the previous [items](###-first-template) with the addition of Git support and .gitinore, GitHub Workflows and GitLab CI files.
+Example project creation of one of the previous [items](#the-very-first-template) with the addition of Git support and .gitinore, GitHub Workflows and GitLab CI files.
 
 ![Demonstration of how the --git -gi -ghw -glci flags work](https://i.imgur.com/CIQThWR.png)
 
@@ -99,7 +99,7 @@ List of options:
 - -di, --dockerignore - Adds a .dockerignore file
 - -kn, -kubernetes - Adds Kubernetes support
 
-Example of creating a project of one of the previous [items](###-first-template) with docker and kubernetes support and a .dockerignore file added.
+Example of creating a project of one of the previous [items](#the-very-first-template) with docker and kubernetes support and a .dockerignore file added.
 
 ![Demo of the --docker -di -kn flags](https://i.imgur.com/7BeXt9q.png)
 
