@@ -53,7 +53,7 @@ The basic options include:
 - -o, --output\<output\> - Sets the location where the template will be used
 - -v, --version\<version\> (REQUIRED) - Sets the version of the SDK
                                 
-Other options can be found in [help](#reference-for-usage-help).
+Other options can be found in [help] (#help).
 
 An example of creating an application project in C#, using the console template, named MyExample, on the path `C:\MyProjects\` and with SDK version net5.
 
@@ -110,19 +110,19 @@ Sometimes you may not have the templates you need. But that's okay, Scaffold pro
 
 Description of the template structure:
 
-1. First, let's find the templates folder, which is next to the Scaffold executable
-![Templates folder](https://i.imgur.com/HcS2A6A.png)
+1. First, let's find the folder with the templates, which is located next to the Scaffold executable
+![Templates folder](https://i.imgur.com/uf6zsC1.png)
 2. Inside `templates` you can see a list of the template folders for the different languages
-![Folders languages](https://i.imgur.com/Li4SaRO.png)
+![Folders languages](https://i.imgur.com/rRurLR9.png)
 3. Inside the `c#` folder you can see a list of folders of specific templates
-![Templates-name folders](https://i.imgur.com/QXhz56k.png)
-4. Inside the `console` folder you can see the tagged folder `{{.ProjectName }}` and the file `template.yml
-![Folders console](https://i.imgur.com/zkWi4s5.png)
+![Templates-name folders](https://i.imgur.com/xfPuXEN.png)
+4. Inside the `console` folder you can see the tagged folder `{{{.ProjectName }}` and the file `template.yml
+![Folders console](https://i.imgur.com/ncdyC46.png)
 5. The `template.yml` file describes the configuration of plugins such as docker and kubernetesm.
 6. Inside the `{{ .ProjectName }}` folder are files and folders marked with special tags. The following tags are currently available:
    - `{{ .ProjectName }}` - Project Name
    - `{{ .Version }}` - Version of the project
    - `{{ .Description }}` - Project Description
-![Folders {{ .ProjectName }}}(https://i.imgur.com/zkWi4s5.png)
+![Folders {{ .ProjectName }}}(https://i.imgur.com/61SzS7c.png)
 
 To add a template, simply add a folder with the template, consistent with the above structure.
