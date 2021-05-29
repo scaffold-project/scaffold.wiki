@@ -123,6 +123,6 @@ Description of the template structure:
    - `{{ .ProjectName }}` - Project Name
    - `{{ .Version }}` - Version of the project
    - `{{ .Description }}` - Project Description
-![Folders {{ .ProjectName }}}(https://i.imgur.com/61SzS7c.png)
+![Folders {{ .ProjectName }}}](https://i.imgur.com/61SzS7c.png)
 
 To add a template, simply add a folder with the template, consistent with the above structure.
