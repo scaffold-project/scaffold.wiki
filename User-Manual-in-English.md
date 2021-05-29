@@ -53,7 +53,7 @@ The basic options include:
 - -o, --output\<output\> - Sets the location where the template will be used
 - -v, --version\<version\> (REQUIRED) - Sets the version of the SDK
                                 
-Other options can be found in [help] (#help).
+Other options can be found in [help](#reference-for-usage-help).
 
 An example of creating an application project in C#, using the console template, named MyExample, on the path `C:\MyProjects\` and with SDK version net5.
 
