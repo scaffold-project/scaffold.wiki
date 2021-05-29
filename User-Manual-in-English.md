@@ -6,7 +6,6 @@ To learn more about Scaffold, click on one of the items:
 
 - [Getting started with Scaffold](#getting-started-with-scaffold)
   - [Reference for usage (Help)](#reference-for-usage-help)
-    - [Русский](#русская-ссылка)
   - [Displaying the list of available templates](#displaying-the-list-of-available-templates)
   - [Create command](#create-command)
     - [The very first template](#the-very-first-template)
@@ -16,8 +15,6 @@ To learn more about Scaffold, click on one of the items:
   - [Adding your own templates](#adding-your-own-templates)
 
 ## Reference for usage (Help)
-
-### Русская ссылка
 
 To get detailed information on the use and available options of the command, you can use the Help command (-h, -?, --help).
 
